@@ -25,8 +25,23 @@ jobs:
             -keyalg RSA -keysize 2048 -validity 10000 \
             -dname "CN=Android Debug,O=Android,C=US"
       - name: Compilar
-        run: ./gradlew --console=plain assembleUniversalFossDebug
-      - uses: actions/upload-artifact@v4
+        run: |
+          set +e
+          ./gradlew --console=plain assembleUniversalFossDebug > build.log 2>&1
+          code=$?
+          echo "=========== ERRORES ==========="
+          grep -nE "^e: |error:|What went wrong|Execution failed for task" -A4 build.log | head -100
+          echo "=========== FINAL DEL LOG ==========="
+          tail -30 build.log
+          exit $code
+      - name: Subir registro
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
+      - name: Subir APK
+        uses: actions/upload-artifact@v4
         with:
           name: Yoru-Music-debug-apk
           path: app/build/outputs/apk/**/*.apk
