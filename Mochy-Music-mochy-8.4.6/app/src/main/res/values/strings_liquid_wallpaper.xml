@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="liquid_glass_title">Liquid glass</string>
+    <string name="hide_home_content_title">Hide music on Home</string>
+    <string name="hide_home_content_desc">Clears every song, album and playlist off Home so only the wallpaper and the bars stay.</string>
+    <string name="liquid_glass_desc">A glass edge that bends what\'s behind it and catches the light. It reaches the bottom bar, the mini player, the lyrics and queue cards and the floating lyrics bubble.</string>
+    <string name="liquid_glass_older_phone">This phone is older than Android 13, so the bottom bar and mini player use a look-alike liquid glass (soft body, bright rim, colour fringe) instead of the real bending lens. Everything else gets the full shine.</string>
+    <string name="liquid_glass_needs_13">The bottom bar and mini player need Android 13 or newer to bend what\'s behind them. On older phones they keep the frosted glass, and everything else still gets the shine.</string>
+    <string name="liquid_glass_intensity">Shine and bend</string>
+    <string name="liquid_glass_soft">Soft</string>
+    <string name="liquid_glass_strong">Strong</string>
+
+    <string name="wallpaper_title">Wallpaper</string>
+    <string name="wallpaper_desc">Put your own picture or looping video behind the app. A video plays without sound and stops while Yoru Music isn\'t on screen. Settings pages keep their black background.</string>
+    <string name="wallpaper_none">No wallpaper</string>
+    <string name="wallpaper_image">Image wallpaper</string>
+    <string name="wallpaper_video">Video wallpaper</string>
+    <string name="wallpaper_choose">Choose image or video</string>
+    <string name="wallpaper_change">Change</string>
+    <string name="wallpaper_remove">Remove</string>
+    <string name="wallpaper_dim">Darken</string>
+    <string name="wallpaper_dim_none">None</string>
+    <string name="wallpaper_dim_dark">Dark</string>
+</resources>
